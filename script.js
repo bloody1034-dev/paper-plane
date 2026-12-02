@@ -4,7 +4,7 @@
   Use country code + number, with no + sign, spaces, or dashes.
   Example format for Pakistan: 923001234567
 */
-const WHATSAPP_NUMBER = ""; // Example: "923001234567"
+const WHATSAPP_NUMBER = "923335239336";
 
 const menuToggle = document.getElementById("menuToggle");
 const navLinks = document.getElementById("navLinks");
